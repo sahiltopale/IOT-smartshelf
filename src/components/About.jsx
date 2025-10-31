@@ -8,8 +8,7 @@ export default function About() {
       role: "Lead IoT Systems Engineer",
       description:
         "Specializes in RFID integration and sensor networks. Led the hardware implementation of the smart shelf system.",
-      image:
-        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face",
+      image: "/darsh.png",
     },
     {
       id: 2,
@@ -17,8 +16,7 @@ export default function About() {
       role: "Software Full Stack Developer",
       description:
         "Built the web dashboard and API integrations. Expert in React and real-time data visualization.",
-      image:
-        "https://images.unsplash.com/photo-1494790108755-2616b86ba457?w=300&h=300&fit=crop&crop=face",
+      image: "/sahil.png",
     },
     {
       id: 3,
@@ -26,8 +24,7 @@ export default function About() {
       role: "Data Analytics Specialist",
       description:
         "Designed the analytics algorithms and ThingSpeak integration for inventory insights and predictions.",
-      image:
-        "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face",
+      image: "",
     },
     {
       id: 4,
@@ -35,8 +32,7 @@ export default function About() {
       role: "Marketing head",
       description:
         "Created the user-friendly interface design and ensured optimal user experience across all platforms.",
-      image:
-        "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face",
+      image: "/sebin.jpg",
     },
   ];
 
